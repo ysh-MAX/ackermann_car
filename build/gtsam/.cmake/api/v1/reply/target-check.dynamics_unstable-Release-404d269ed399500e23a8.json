@@ -1,0 +1,149 @@
+{
+	"backtrace" : 3,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_custom_target",
+			"gtsamAddTestsGlob_impl",
+			"gtsamAddTestsGlob",
+			"add_dependencies"
+		],
+		"files" : 
+		[
+			"cmake/GtsamTesting.cmake",
+			"gtsam_unstable/dynamics/tests/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 1
+			},
+			{
+				"command" : 2,
+				"file" : 1,
+				"line" : 1,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 30,
+				"parent" : 1
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 129,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			}
+		]
+	},
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 4,
+			"id" : "testIMUSystem::@7ffda0e9a29737eca63a"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "testPendulumFactors::@7ffda0e9a29737eca63a"
+		},
+		{
+			"backtrace" : 6,
+			"id" : "testPoseRTV::@7ffda0e9a29737eca63a"
+		},
+		{
+			"backtrace" : 7,
+			"id" : "testSimpleHelicopter::@7ffda0e9a29737eca63a"
+		},
+		{
+			"backtrace" : 8,
+			"id" : "testVelocityConstraint::@7ffda0e9a29737eca63a"
+		},
+		{
+			"backtrace" : 9,
+			"id" : "testVelocityConstraint3::@7ffda0e9a29737eca63a"
+		}
+	],
+	"folder" : 
+	{
+		"name" : "Unit tests"
+	},
+	"id" : "check.dynamics_unstable::@7ffda0e9a29737eca63a",
+	"name" : "check.dynamics_unstable",
+	"paths" : 
+	{
+		"build" : "gtsam_unstable/dynamics/tests",
+		"source" : "gtsam_unstable/dynamics/tests"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "",
+			"sourceIndexes" : 
+			[
+				0
+			]
+		},
+		{
+			"name" : "CMake Rules",
+			"sourceIndexes" : 
+			[
+				1
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 3,
+			"isGenerated" : true,
+			"path" : "/home/yu/Desktop/workspace/ackerman_ws/build/gtsam/gtsam_unstable/dynamics/tests/CMakeFiles/check.dynamics_unstable",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "/home/yu/Desktop/workspace/ackerman_ws/build/gtsam/gtsam_unstable/dynamics/tests/CMakeFiles/check.dynamics_unstable.rule",
+			"sourceGroupIndex" : 1
+		}
+	],
+	"type" : "UTILITY"
+}

@@ -1,0 +1,189 @@
+{
+	"backtrace" : 3,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_custom_target",
+			"gtsamAddTestsGlob_impl",
+			"gtsamAddTestsGlob",
+			"add_dependencies"
+		],
+		"files" : 
+		[
+			"cmake/GtsamTesting.cmake",
+			"gtsam/symbolic/tests/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 1
+			},
+			{
+				"command" : 2,
+				"file" : 1,
+				"line" : 1,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 30,
+				"parent" : 1
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 129,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			}
+		]
+	},
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 4,
+			"id" : "testSerializationSymbolic::@f8e6a2256bdbf6619158"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "testSymbolicBayesNet::@f8e6a2256bdbf6619158"
+		},
+		{
+			"backtrace" : 6,
+			"id" : "testSymbolicBayesTree::@f8e6a2256bdbf6619158"
+		},
+		{
+			"backtrace" : 7,
+			"id" : "testSymbolicConditional::@f8e6a2256bdbf6619158"
+		},
+		{
+			"backtrace" : 8,
+			"id" : "testSymbolicEliminationTree::@f8e6a2256bdbf6619158"
+		},
+		{
+			"backtrace" : 9,
+			"id" : "testSymbolicFactor::@f8e6a2256bdbf6619158"
+		},
+		{
+			"backtrace" : 10,
+			"id" : "testSymbolicFactorGraph::@f8e6a2256bdbf6619158"
+		},
+		{
+			"backtrace" : 11,
+			"id" : "testSymbolicISAM::@f8e6a2256bdbf6619158"
+		},
+		{
+			"backtrace" : 12,
+			"id" : "testSymbolicJunctionTree::@f8e6a2256bdbf6619158"
+		},
+		{
+			"backtrace" : 13,
+			"id" : "testVariableIndex::@f8e6a2256bdbf6619158"
+		}
+	],
+	"folder" : 
+	{
+		"name" : "Unit tests"
+	},
+	"id" : "check.symbolic::@f8e6a2256bdbf6619158",
+	"name" : "check.symbolic",
+	"paths" : 
+	{
+		"build" : "gtsam/symbolic/tests",
+		"source" : "gtsam/symbolic/tests"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "",
+			"sourceIndexes" : 
+			[
+				0
+			]
+		},
+		{
+			"name" : "CMake Rules",
+			"sourceIndexes" : 
+			[
+				1
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 3,
+			"isGenerated" : true,
+			"path" : "/home/yu/Desktop/workspace/ackerman_ws/build/gtsam/gtsam/symbolic/tests/CMakeFiles/check.symbolic",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "/home/yu/Desktop/workspace/ackerman_ws/build/gtsam/gtsam/symbolic/tests/CMakeFiles/check.symbolic.rule",
+			"sourceGroupIndex" : 1
+		}
+	],
+	"type" : "UTILITY"
+}

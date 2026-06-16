@@ -1,0 +1,229 @@
+{
+	"backtrace" : 3,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_custom_target",
+			"gtsamAddTestsGlob_impl",
+			"gtsamAddTestsGlob",
+			"add_dependencies"
+		],
+		"files" : 
+		[
+			"cmake/GtsamTesting.cmake",
+			"gtsam/discrete/tests/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 1
+			},
+			{
+				"command" : 2,
+				"file" : 1,
+				"line" : 1,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 30,
+				"parent" : 1
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 129,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			}
+		]
+	},
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 4,
+			"id" : "testAlgebraicDecisionTree::@898c4784d78e75af51e6"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "testDecisionTree::@898c4784d78e75af51e6"
+		},
+		{
+			"backtrace" : 6,
+			"id" : "testDecisionTreeFactor::@898c4784d78e75af51e6"
+		},
+		{
+			"backtrace" : 7,
+			"id" : "testDiscreteBayesNet::@898c4784d78e75af51e6"
+		},
+		{
+			"backtrace" : 8,
+			"id" : "testDiscreteBayesTree::@898c4784d78e75af51e6"
+		},
+		{
+			"backtrace" : 9,
+			"id" : "testDiscreteConditional::@898c4784d78e75af51e6"
+		},
+		{
+			"backtrace" : 10,
+			"id" : "testDiscreteDistribution::@898c4784d78e75af51e6"
+		},
+		{
+			"backtrace" : 11,
+			"id" : "testDiscreteFactor::@898c4784d78e75af51e6"
+		},
+		{
+			"backtrace" : 12,
+			"id" : "testDiscreteFactorGraph::@898c4784d78e75af51e6"
+		},
+		{
+			"backtrace" : 13,
+			"id" : "testDiscreteLookupDAG::@898c4784d78e75af51e6"
+		},
+		{
+			"backtrace" : 14,
+			"id" : "testDiscreteMarginals::@898c4784d78e75af51e6"
+		},
+		{
+			"backtrace" : 15,
+			"id" : "testDiscreteValues::@898c4784d78e75af51e6"
+		},
+		{
+			"backtrace" : 16,
+			"id" : "testSerializationDiscrete::@898c4784d78e75af51e6"
+		},
+		{
+			"backtrace" : 17,
+			"id" : "testSignature::@898c4784d78e75af51e6"
+		}
+	],
+	"folder" : 
+	{
+		"name" : "Unit tests"
+	},
+	"id" : "check.discrete::@898c4784d78e75af51e6",
+	"name" : "check.discrete",
+	"paths" : 
+	{
+		"build" : "gtsam/discrete/tests",
+		"source" : "gtsam/discrete/tests"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "",
+			"sourceIndexes" : 
+			[
+				0
+			]
+		},
+		{
+			"name" : "CMake Rules",
+			"sourceIndexes" : 
+			[
+				1
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 3,
+			"isGenerated" : true,
+			"path" : "/home/yu/Desktop/workspace/ackerman_ws/build/gtsam/gtsam/discrete/tests/CMakeFiles/check.discrete",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "/home/yu/Desktop/workspace/ackerman_ws/build/gtsam/gtsam/discrete/tests/CMakeFiles/check.discrete.rule",
+			"sourceGroupIndex" : 1
+		}
+	],
+	"type" : "UTILITY"
+}

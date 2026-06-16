@@ -1,0 +1,8 @@
+[console_scripts]
+ackermann_controller = ackermann_car.ackermann_controller:main
+map_saver = ackermann_car.map_saver:main
+nav2_ackermann_bridge = ackermann_car.nav2_ackermann_bridge:main
+nav_goal_sender = ackermann_car.nav_goal_sender:main
+odom_publisher = ackermann_car.odom_publisher:main
+twist_to_ackermann = ackermann_car.twist_to_ackermann:main
+

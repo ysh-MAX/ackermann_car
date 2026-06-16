@@ -1,0 +1,334 @@
+[0.000000] (-) TimerEvent: {}
+[0.000591] (ackermann_car) JobQueued: {'identifier': 'ackermann_car', 'dependencies': OrderedDict()}
+[0.000642] (gtsam) JobQueued: {'identifier': 'gtsam', 'dependencies': OrderedDict()}
+[0.000657] (ackermann_car) JobStarted: {'identifier': 'ackermann_car'}
+[0.011371] (gtsam) JobStarted: {'identifier': 'gtsam'}
+[0.099857] (-) TimerEvent: {}
+[0.195072] (gtsam) JobProgress: {'identifier': 'gtsam', 'progress': 'cmake'}
+[0.196368] (gtsam) Command: {'cmd': ['/usr/bin/cmake', '/home/yu/Desktop/workspace/ackerman_ws/gtsam', '-DCMAKE_INSTALL_PREFIX=/home/yu/Desktop/workspace/ackerman_ws/install/gtsam'], 'cwd': '/home/yu/Desktop/workspace/ackerman_ws/build/gtsam', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'yu'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/yu'), ('OLDPWD', '/home/yu/Desktop/workspace'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('SYSTEMD_EXEC_PID', '1531'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/yu/Desktop/ackerman_ws/install:/home/yu/Desktop/robot_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'yu'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/yu/Desktop/ackerman_ws/install/gtsam/lib/x86_64-linux-gnu/pkgconfig:/home/yu/Desktop/ackerman_ws/install/gtsam/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'yu'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/home/yu/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/yu-virtual-machine:@/tmp/.ICE-unix/1497,unix/yu-virtual-machine:/tmp/.ICE-unix/1497'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/a0eaa55a_a5f9_4e55_ad8a_f2095041e1ae'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.102'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/yu/Desktop/ackerman_ws/install/ackermann_car:/home/yu/Desktop/robot_ws/install/tf2_turtlesim_demo:/home/yu/Desktop/robot_ws/install/tf2:/home/yu/Desktop/robot_ws/install/test_mrobot_description:/home/yu/Desktop/robot_ws/install/robot_description:/home/yu/Desktop/robot_ws/install/py_subpubsvr:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/yu/Desktop/workspace/ackerman_ws/build/gtsam'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/yu/Desktop/ackerman_ws/install/ackermann_car/lib/python3.10/site-packages:/home/yu/Desktop/robot_ws/install/tf2_turtlesim_demo/lib/python3.10/site-packages:/home/yu/Desktop/robot_ws/install/tf2/lib/python3.10/site-packages:/home/yu/Desktop/robot_ws/install/test_mrobot_description/lib/python3.10/site-packages:/home/yu/Desktop/robot_ws/install/robot_description/lib/python3.10/site-packages:/home/yu/Desktop/robot_ws/install/py_subpubsvr/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/yu/Desktop/ackerman_ws/install/ackermann_car:/home/yu/Desktop/robot_ws/install/tf2_turtlesim_demo:/home/yu/Desktop/robot_ws/install/tf2:/home/yu/Desktop/robot_ws/install/test_mrobot_description:/home/yu/Desktop/robot_ws/install/robot_description:/home/yu/Desktop/robot_ws/install/py_subpubsvr:/opt/ros/humble')]), 'shell': False}
+[0.200032] (-) TimerEvent: {}
+[0.300323] (-) TimerEvent: {}
+[0.331290] (gtsam) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.400451] (-) TimerEvent: {}
+[0.409458] (gtsam) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.421471] (gtsam) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.498294] (gtsam) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.500539] (-) TimerEvent: {}
+[0.503991] (gtsam) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.504420] (gtsam) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.505750] (gtsam) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.509328] (gtsam) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.553373] (ackermann_car) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/ackermann_car', 'build', '--build-base', '/home/yu/Desktop/workspace/ackerman_ws/build/ackermann_car/build', 'install', '--record', '/home/yu/Desktop/workspace/ackerman_ws/build/ackermann_car/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/yu/Desktop/workspace/ackerman_ws/src/ackermann_car', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'yu', 'LC_TIME': 'zh_CN.UTF-8', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/yu', 'OLDPWD': '/home/yu/Desktop/workspace', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'zh_CN.UTF-8', 'SYSTEMD_EXEC_PID': '1531', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'COLCON_PREFIX_PATH': '/home/yu/Desktop/ackerman_ws/install:/home/yu/Desktop/robot_ws/install', 'ROS_DISTRO': 'humble', 'GTK_IM_MODULE': 'fcitx', 'LOGNAME': 'yu', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': '/home/yu/Desktop/ackerman_ws/install/gtsam/lib/x86_64-linux-gnu/pkgconfig:/home/yu/Desktop/ackerman_ws/install/gtsam/lib/pkgconfig', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'yu', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'WINDOWPATH': '2', 'PATH': '/opt/ros/humble/bin:/home/yu/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/yu-virtual-machine:@/tmp/.ICE-unix/1497,unix/yu-virtual-machine:/tmp/.ICE-unix/1497', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'zh_CN.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/a0eaa55a_a5f9_4e55_ad8a_f2095041e1ae', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'zh_CN.UTF-8', 'XMODIFIERS': '@im=fcitx', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'GNOME_TERMINAL_SERVICE': ':1.102', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/yu/Desktop/ackerman_ws/install/ackermann_car:/home/yu/Desktop/robot_ws/install/tf2_turtlesim_demo:/home/yu/Desktop/robot_ws/install/tf2:/home/yu/Desktop/robot_ws/install/test_mrobot_description:/home/yu/Desktop/robot_ws/install/robot_description:/home/yu/Desktop/robot_ws/install/py_subpubsvr:/opt/ros/humble', 'SHELL': '/bin/bash', 'LC_NAME': 'zh_CN.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'zh_CN.UTF-8', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'LC_IDENTIFICATION': 'zh_CN.UTF-8', 'QT_IM_MODULE': 'fcitx', 'PWD': '/home/yu/Desktop/workspace/ackerman_ws/build/ackermann_car', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/yu/Desktop/workspace/ackerman_ws/build/ackermann_car/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/yu/Desktop/workspace/ackerman_ws/install/ackermann_car/lib/python3.10/site-packages:/home/yu/Desktop/ackerman_ws/install/ackermann_car/lib/python3.10/site-packages:/home/yu/Desktop/robot_ws/install/tf2_turtlesim_demo/lib/python3.10/site-packages:/home/yu/Desktop/robot_ws/install/tf2/lib/python3.10/site-packages:/home/yu/Desktop/robot_ws/install/test_mrobot_description/lib/python3.10/site-packages:/home/yu/Desktop/robot_ws/install/robot_description/lib/python3.10/site-packages:/home/yu/Desktop/robot_ws/install/py_subpubsvr/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'zh_CN.UTF-8', 'LC_PAPER': 'zh_CN.UTF-8', 'COLCON': '1', 'VTE_VERSION': '6800'}, 'shell': False}
+[0.571031] (gtsam) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.576498] (gtsam) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.576766] (gtsam) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.577079] (gtsam) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.577474] (gtsam) StdoutLine: {'line': b'-- GTSAM Version: 4.2a9\n'}
+[0.582243] (gtsam) StdoutLine: {'line': b'-- Performing Test COMPILER_HAS_WSUGGEST_OVERRIDE\n'}
+[0.600724] (-) TimerEvent: {}
+[0.651716] (gtsam) StdoutLine: {'line': b'-- Performing Test COMPILER_HAS_WSUGGEST_OVERRIDE - Success\n'}
+[0.652354] (gtsam) StdoutLine: {'line': b'-- Performing Test COMPILER_HAS_WMISSING_OVERRIDE\n'}
+[0.671444] (gtsam) StdoutLine: {'line': b'-- Performing Test COMPILER_HAS_WMISSING_OVERRIDE - Failed\n'}
+[0.673311] (gtsam) StdoutLine: {'line': b'-- GTSAM_POSE3_EXPMAP=ON, enabling GTSAM_ROT3_EXPMAP as well\n'}
+[0.700841] (-) TimerEvent: {}
+[0.725455] (ackermann_car) StdoutLine: {'line': b'running egg_info\n'}
+[0.725616] (ackermann_car) StdoutLine: {'line': b'writing ../../build/ackermann_car/ackermann_car.egg-info/PKG-INFO\n'}
+[0.725668] (ackermann_car) StdoutLine: {'line': b'writing dependency_links to ../../build/ackermann_car/ackermann_car.egg-info/dependency_links.txt\n'}
+[0.725709] (ackermann_car) StdoutLine: {'line': b'writing entry points to ../../build/ackermann_car/ackermann_car.egg-info/entry_points.txt\n'}
+[0.725747] (ackermann_car) StdoutLine: {'line': b'writing requirements to ../../build/ackermann_car/ackermann_car.egg-info/requires.txt\n'}
+[0.725785] (ackermann_car) StdoutLine: {'line': b'writing top-level names to ../../build/ackermann_car/ackermann_car.egg-info/top_level.txt\n'}
+[0.727425] (ackermann_car) StdoutLine: {'line': b"reading manifest file '../../build/ackermann_car/ackermann_car.egg-info/SOURCES.txt'\n"}
+[0.727708] (ackermann_car) StdoutLine: {'line': b"writing manifest file '../../build/ackermann_car/ackermann_car.egg-info/SOURCES.txt'\n"}
+[0.727798] (ackermann_car) StdoutLine: {'line': b'running build\n'}
+[0.727842] (ackermann_car) StdoutLine: {'line': b'running build_py\n'}
+[0.728185] (ackermann_car) StdoutLine: {'line': b'running install\n'}
+[0.728416] (ackermann_car) StdoutLine: {'line': b'running install_lib\n'}
+[0.729450] (ackermann_car) StdoutLine: {'line': b'running install_data\n'}
+[0.729646] (ackermann_car) StdoutLine: {'line': b'copying config/nav2_params.txt -> /home/yu/Desktop/workspace/ackerman_ws/install/ackermann_car/share/ackermann_car/config\n'}
+[0.730514] (ackermann_car) StdoutLine: {'line': b'running install_egg_info\n'}
+[0.731444] (ackermann_car) StdoutLine: {'line': b"removing '/home/yu/Desktop/workspace/ackerman_ws/install/ackermann_car/lib/python3.10/site-packages/ackermann_car-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[0.731675] (ackermann_car) StdoutLine: {'line': b'Copying ../../build/ackermann_car/ackermann_car.egg-info to /home/yu/Desktop/workspace/ackerman_ws/install/ackermann_car/lib/python3.10/site-packages/ackermann_car-0.0.0-py3.10.egg-info\n'}
+[0.732262] (ackermann_car) StdoutLine: {'line': b'running install_scripts\n'}
+[0.747360] (ackermann_car) StdoutLine: {'line': b'Installing ackermann_controller script to /home/yu/Desktop/workspace/ackerman_ws/install/ackermann_car/lib/ackermann_car\n'}
+[0.747558] (ackermann_car) StdoutLine: {'line': b'Installing map_saver script to /home/yu/Desktop/workspace/ackerman_ws/install/ackermann_car/lib/ackermann_car\n'}
+[0.747719] (ackermann_car) StdoutLine: {'line': b'Installing nav2_ackermann_bridge script to /home/yu/Desktop/workspace/ackerman_ws/install/ackermann_car/lib/ackermann_car\n'}
+[0.748253] (ackermann_car) StdoutLine: {'line': b'Installing nav_goal_sender script to /home/yu/Desktop/workspace/ackerman_ws/install/ackermann_car/lib/ackermann_car\n'}
+[0.748377] (ackermann_car) StdoutLine: {'line': b'Installing odom_publisher script to /home/yu/Desktop/workspace/ackerman_ws/install/ackermann_car/lib/ackermann_car\n'}
+[0.748447] (ackermann_car) StdoutLine: {'line': b'Installing twist_to_ackermann script to /home/yu/Desktop/workspace/ackerman_ws/install/ackermann_car/lib/ackermann_car\n'}
+[0.748604] (ackermann_car) StdoutLine: {'line': b"writing list of installed files to '/home/yu/Desktop/workspace/ackerman_ws/build/ackermann_car/install.log'\n"}
+[0.763909] (ackermann_car) CommandEnded: {'returncode': 0}
+[0.775613] (ackermann_car) JobEnded: {'identifier': 'ackermann_car', 'rc': 0}
+[0.800975] (-) TimerEvent: {}
+[0.857736] (gtsam) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.65") found components: serialization system filesystem thread program_options date_time timer chrono regex \n'}
+[0.860691] (gtsam) StdoutLine: {'line': b'-- Found Eigen version: 3.3.7\n'}
+[0.862298] (gtsam) StdoutLine: {'line': b'-- Looking for execinfo.h\n'}
+[0.901248] (-) TimerEvent: {}
+[0.918555] (gtsam) StdoutLine: {'line': b'-- Looking for execinfo.h - found\n'}
+[0.918706] (gtsam) StdoutLine: {'line': b'-- Looking for getline\n'}
+[0.975386] (gtsam) StdoutLine: {'line': b'-- Looking for getline - found\n'}
+[1.001362] (-) TimerEvent: {}
+[1.030032] (gtsam) StdoutLine: {'line': b'-- checking for thread-local storage - found\n'}
+[1.033388] (gtsam) StdoutLine: {'line': b'-- Could NOT find MKL (missing: MKL_INCLUDE_DIR MKL_LIBRARIES) \n'}
+[1.101602] (-) TimerEvent: {}
+[1.202023] (-) TimerEvent: {}
+[1.249533] (gtsam) StdoutLine: {'line': b'-- Found OpenMP_C: -fopenmp (found version "4.5") \n'}
+[1.302181] (-) TimerEvent: {}
+[1.321951] (gtsam) StdoutLine: {'line': b'-- Found OpenMP_CXX: -fopenmp (found version "4.5") \n'}
+[1.322241] (gtsam) StdoutLine: {'line': b'-- Found OpenMP: TRUE (found version "4.5")  \n'}
+[1.334159] (gtsam) StdoutLine: {'line': b'-- Found TBB: /usr/include (found suitable version "2021.5", minimum required is "4.4") found components: tbb tbbmalloc \n'}
+[1.336232] (gtsam) StdoutLine: {'line': b'-- Building 3rdparty\n'}
+[1.340315] (gtsam) StdoutLine: {'line': b'-- Found GeographicLib: /usr/lib/x86_64-linux-gnu  \n'}
+[1.345058] (gtsam) StdoutLine: {'line': b'-- Building base\n'}
+[1.347993] (gtsam) StdoutLine: {'line': b'-- Building basis\n'}
+[1.351242] (gtsam) StdoutLine: {'line': b'-- Building geometry\n'}
+[1.357557] (gtsam) StdoutLine: {'line': b'-- Building inference\n'}
+[1.359624] (gtsam) StdoutLine: {'line': b'-- Building symbolic\n'}
+[1.362833] (gtsam) StdoutLine: {'line': b'-- Building discrete\n'}
+[1.366191] (gtsam) StdoutLine: {'line': b'-- Building hybrid\n'}
+[1.370278] (gtsam) StdoutLine: {'line': b'-- Building linear\n'}
+[1.375640] (gtsam) StdoutLine: {'line': b'-- Building nonlinear\n'}
+[1.378530] (gtsam) StdoutLine: {'line': b'-- Building sam\n'}
+[1.380508] (gtsam) StdoutLine: {'line': b'-- Building sfm\n'}
+[1.383617] (gtsam) StdoutLine: {'line': b'-- Building slam\n'}
+[1.389348] (gtsam) StdoutLine: {'line': b'-- Building navigation\n'}
+[1.393542] (gtsam) StdoutLine: {'line': b'-- GTSAM Version: 4.2.0\n'}
+[1.393629] (gtsam) StdoutLine: {'line': b'-- Install prefix: /home/yu/Desktop/workspace/ackerman_ws/install/gtsam\n'}
+[1.393740] (gtsam) StdoutLine: {'line': b'-- Building GTSAM - shared: ON\n'}
+[1.402318] (-) TimerEvent: {}
+[1.412067] (gtsam) StdoutLine: {'line': b'-- Building base_unstable\n'}
+[1.413294] (gtsam) StdoutLine: {'line': b'-- Building geometry_unstable\n'}
+[1.415553] (gtsam) StdoutLine: {'line': b'-- Building linear_unstable\n'}
+[1.417191] (gtsam) StdoutLine: {'line': b'-- Building discrete_unstable\n'}
+[1.419691] (gtsam) StdoutLine: {'line': b'-- Building dynamics_unstable\n'}
+[1.421481] (gtsam) StdoutLine: {'line': b'-- Building nonlinear_unstable\n'}
+[1.424273] (gtsam) StdoutLine: {'line': b'-- Building slam_unstable\n'}
+[1.429422] (gtsam) StdoutLine: {'line': b'-- Building partition_unstable\n'}
+[1.431120] (gtsam) StdoutLine: {'line': b'-- GTSAM_UNSTABLE Version: 4.2.0\n'}
+[1.431253] (gtsam) StdoutLine: {'line': b'-- Install prefix: /home/yu/Desktop/workspace/ackerman_ws/install/gtsam\n'}
+[1.435846] (gtsam) StdoutLine: {'line': b'-- Wrote /home/yu/Desktop/workspace/ackerman_ws/build/gtsam/GTSAMConfig.cmake\n'}
+[1.436751] (gtsam) StdoutLine: {'line': b'-- Wrote /home/yu/Desktop/workspace/ackerman_ws/build/gtsam/GTSAM_UNSTABLEConfig.cmake\n'}
+[1.438981] (gtsam) StdoutLine: {'line': b'-- Could NOT find Doxygen (missing: DOXYGEN_EXECUTABLE) \n'}
+[1.439789] (gtsam) StdoutLine: {'line': b'-- ===============================================================\n'}
+[1.439873] (gtsam) StdoutLine: {'line': b'-- ================  Configuration Options  ======================\n'}
+[1.439915] (gtsam) StdoutLine: {'line': b'--  CMAKE_CXX_COMPILER_ID type                       : GNU\n'}
+[1.440152] (gtsam) StdoutLine: {'line': b'--  CMAKE_CXX_COMPILER_VERSION                       : 11.4.0\n'}
+[1.440222] (gtsam) StdoutLine: {'line': b'--  CMake version                                    : 3.22.1\n'}
+[1.440287] (gtsam) StdoutLine: {'line': b'--  CMake generator                                  : Unix Makefiles\n'}
+[1.440427] (gtsam) StdoutLine: {'line': b'--  CMake build tool                                 : /usr/bin/gmake\n'}
+[1.440538] (gtsam) StdoutLine: {'line': b'-- Build flags                                               \n'}
+[1.440600] (gtsam) StdoutLine: {'line': b'--  Build Tests                                      : Enabled\n'}
+[1.440645] (gtsam) StdoutLine: {'line': b"--  Build examples with 'make all'                   : Enabled\n"}
+[1.440683] (gtsam) StdoutLine: {'line': b"--  Build timing scripts with 'make all'             : Disabled\n"}
+[1.440720] (gtsam) StdoutLine: {'line': b'--  Build shared GTSAM libraries                     : Enabled\n'}
+[1.440778] (gtsam) StdoutLine: {'line': b'--  Put build type in library name                   : Enabled\n'}
+[1.440892] (gtsam) StdoutLine: {'line': b'--  Build libgtsam_unstable                          : Enabled\n'}
+[1.440966] (gtsam) StdoutLine: {'line': b'--  Build GTSAM unstable Python                      : Enabled\n'}
+[1.441144] (gtsam) StdoutLine: {'line': b'--  Build MATLAB Toolbox for unstable                : Disabled\n'}
+[1.441260] (gtsam) StdoutLine: {'line': b'--  Build for native architecture                    : Disabled\n'}
+[1.441360] (gtsam) StdoutLine: {'line': b'--  Build type                                       : Release\n'}
+[1.441444] (gtsam) StdoutLine: {'line': b'--  C compilation flags                              :  -O3 -DNDEBUG\n'}
+[1.441488] (gtsam) StdoutLine: {'line': b'--  C++ compilation flags                            :  -O3 -DNDEBUG\n'}
+[1.441677] (gtsam) StdoutLine: {'line': b'--  GTSAM_COMPILE_FEATURES_PUBLIC                    : cxx_std_11\n'}
+[1.441756] (gtsam) StdoutLine: {'line': b'--  GTSAM_COMPILE_OPTIONS_PUBLIC                     : \n'}
+[1.441829] (gtsam) StdoutLine: {'line': b'--  GTSAM_COMPILE_DEFINITIONS_PUBLIC                 : \n'}
+[1.441922] (gtsam) StdoutLine: {'line': b'--  GTSAM_COMPILE_OPTIONS_PUBLIC_RELEASE             : \n'}
+[1.442076] (gtsam) StdoutLine: {'line': b'--  GTSAM_COMPILE_DEFINITIONS_PUBLIC_RELEASE         : \n'}
+[1.442180] (gtsam) StdoutLine: {'line': b'--  Use System Eigen                                 : OFF (Using version: 3.3.7)\n'}
+[1.442351] (gtsam) StdoutLine: {'line': b'--  Use System Metis                                 : OFF\n'}
+[1.442445] (gtsam) StdoutLine: {'line': b'--  Using Boost version                              : 1.74.0\n'}
+[1.442537] (gtsam) StdoutLine: {'line': b'--  Use Intel TBB                                    : Yes (Version: 2021.5)\n'}
+[1.442629] (gtsam) StdoutLine: {'line': b'--  Eigen will use MKL                               : MKL not found\n'}
+[1.442787] (gtsam) StdoutLine: {'line': b'--  Eigen will use MKL and OpenMP                    : OpenMP found but GTSAM_WITH_EIGEN_MKL is disabled\n'}
+[1.442871] (gtsam) StdoutLine: {'line': b'--  Default allocator                                : TBB\n'}
+[1.442963] (gtsam) StdoutLine: {'line': b'--  Cheirality exceptions enabled                    : YES\n'}
+[1.443021] (gtsam) StdoutLine: {'line': b'--  Build with ccache                                : No\n'}
+[1.443232] (gtsam) StdoutLine: {'line': b'-- Packaging flags\n'}
+[1.443298] (gtsam) StdoutLine: {'line': b'--  CPack Source Generator                           : TGZ\n'}
+[1.443339] (gtsam) StdoutLine: {'line': b'--  CPack Generator                                  : TGZ\n'}
+[1.443376] (gtsam) StdoutLine: {'line': b'-- GTSAM flags                                               \n'}
+[1.443413] (gtsam) StdoutLine: {'line': b'--  Quaternions as default Rot3                      : Disabled\n'}
+[1.443451] (gtsam) StdoutLine: {'line': b'--  Runtime consistency checking                     : Disabled\n'}
+[1.443488] (gtsam) StdoutLine: {'line': b'--  Rot3 retract is full ExpMap                      : Enabled\n'}
+[1.443525] (gtsam) StdoutLine: {'line': b'--  Pose3 retract is full ExpMap                     : Enabled\n'}
+[1.443564] (gtsam) StdoutLine: {'line': b'--  Allow features deprecated in GTSAM 4.2           : Enabled\n'}
+[1.443601] (gtsam) StdoutLine: {'line': b'--  Metis-based Nested Dissection                    : Enabled\n'}
+[1.443639] (gtsam) StdoutLine: {'line': b'--  Use tangent-space preintegration                 : Enabled\n'}
+[1.443697] (gtsam) StdoutLine: {'line': b'-- MATLAB toolbox flags\n'}
+[1.443736] (gtsam) StdoutLine: {'line': b'--  Install MATLAB toolbox                           : Disabled\n'}
+[1.443773] (gtsam) StdoutLine: {'line': b'-- Python toolbox flags                                      \n'}
+[1.443810] (gtsam) StdoutLine: {'line': b'--  Build Python module with pybind                  : Disabled\n'}
+[1.443846] (gtsam) StdoutLine: {'line': b'-- ===============================================================\n'}
+[1.453321] (gtsam) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.502441] (-) TimerEvent: {}
+[1.602802] (-) TimerEvent: {}
+[1.704249] (-) TimerEvent: {}
+[1.804719] (-) TimerEvent: {}
+[1.905339] (-) TimerEvent: {}
+[2.005740] (-) TimerEvent: {}
+[2.106186] (-) TimerEvent: {}
+[2.206533] (-) TimerEvent: {}
+[2.306880] (-) TimerEvent: {}
+[2.407232] (-) TimerEvent: {}
+[2.508440] (-) TimerEvent: {}
+[2.608776] (-) TimerEvent: {}
+[2.709340] (-) TimerEvent: {}
+[2.769183] (gtsam) StdoutLine: {'line': b'-- Generating done\n'}
+[2.809474] (-) TimerEvent: {}
+[2.909933] (-) TimerEvent: {}
+[3.010370] (-) TimerEvent: {}
+[3.096067] (gtsam) StdoutLine: {'line': b'-- Build files have been written to: /home/yu/Desktop/workspace/ackerman_ws/build/gtsam\n'}
+[3.110668] (-) TimerEvent: {}
+[3.125294] (gtsam) CommandEnded: {'returncode': 0}
+[3.125872] (gtsam) JobProgress: {'identifier': 'gtsam', 'progress': 'build'}
+[3.126447] (gtsam) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/yu/Desktop/workspace/ackerman_ws/build/gtsam', '--', '-j16', '-l16'], 'cwd': '/home/yu/Desktop/workspace/ackerman_ws/build/gtsam', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'yu'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/yu'), ('OLDPWD', '/home/yu/Desktop/workspace'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('SYSTEMD_EXEC_PID', '1531'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/yu/Desktop/ackerman_ws/install:/home/yu/Desktop/robot_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'yu'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/yu/Desktop/ackerman_ws/install/gtsam/lib/x86_64-linux-gnu/pkgconfig:/home/yu/Desktop/ackerman_ws/install/gtsam/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'yu'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/home/yu/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/yu-virtual-machine:@/tmp/.ICE-unix/1497,unix/yu-virtual-machine:/tmp/.ICE-unix/1497'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/a0eaa55a_a5f9_4e55_ad8a_f2095041e1ae'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.102'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/yu/Desktop/ackerman_ws/install/ackermann_car:/home/yu/Desktop/robot_ws/install/tf2_turtlesim_demo:/home/yu/Desktop/robot_ws/install/tf2:/home/yu/Desktop/robot_ws/install/test_mrobot_description:/home/yu/Desktop/robot_ws/install/robot_description:/home/yu/Desktop/robot_ws/install/py_subpubsvr:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/yu/Desktop/workspace/ackerman_ws/build/gtsam'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/yu/Desktop/ackerman_ws/install/ackermann_car/lib/python3.10/site-packages:/home/yu/Desktop/robot_ws/install/tf2_turtlesim_demo/lib/python3.10/site-packages:/home/yu/Desktop/robot_ws/install/tf2/lib/python3.10/site-packages:/home/yu/Desktop/robot_ws/install/test_mrobot_description/lib/python3.10/site-packages:/home/yu/Desktop/robot_ws/install/robot_description/lib/python3.10/site-packages:/home/yu/Desktop/robot_ws/install/py_subpubsvr/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/yu/Desktop/ackerman_ws/install/ackermann_car:/home/yu/Desktop/robot_ws/install/tf2_turtlesim_demo:/home/yu/Desktop/robot_ws/install/tf2:/home/yu/Desktop/robot_ws/install/test_mrobot_description:/home/yu/Desktop/robot_ws/install/robot_description:/home/yu/Desktop/robot_ws/install/py_subpubsvr:/opt/ros/humble')]), 'shell': False}
+[3.210831] (-) TimerEvent: {}
+[3.246596] (gtsam) StdoutLine: {'line': b'[  2%] \x1b[32mBuilding CXX object CppUnitLite/CMakeFiles/CppUnitLite.dir/TestResult.cpp.o\x1b[0m\n'}
+[3.246766] (gtsam) StdoutLine: {'line': b'[  2%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/error.c.o\x1b[0m\n'}
+[3.246820] (gtsam) StdoutLine: {'line': b'[  2%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/csr.c.o\x1b[0m\n'}
+[3.246864] (gtsam) StdoutLine: {'line': b'[  2%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/b64.c.o\x1b[0m\n'}
+[3.247902] (gtsam) StdoutLine: {'line': b'[  2%] \x1b[32mBuilding CXX object CppUnitLite/CMakeFiles/CppUnitLite.dir/Test.cpp.o\x1b[0m\n'}
+[3.249555] (gtsam) StdoutLine: {'line': b'[  2%] \x1b[32mBuilding CXX object CppUnitLite/CMakeFiles/CppUnitLite.dir/TestRegistry.cpp.o\x1b[0m\n'}
+[3.252532] (gtsam) StdoutLine: {'line': b'[  2%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/getopt.c.o\x1b[0m\n'}
+[3.252772] (gtsam) StdoutLine: {'line': b'[  2%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/blas.c.o\x1b[0m\n'}
+[3.255654] (gtsam) StdoutLine: {'line': b'[  2%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/gkregex.c.o\x1b[0m\n'}
+[3.255871] (gtsam) StdoutLine: {'line': b'[  2%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/evaluate.c.o\x1b[0m\n'}
+[3.255971] (gtsam) StdoutLine: {'line': b'[  2%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/fkvkselect.c.o\x1b[0m\n'}
+[3.256057] (gtsam) StdoutLine: {'line': b'[  2%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/htable.c.o\x1b[0m\n'}
+[3.256136] (gtsam) StdoutLine: {'line': b'[  2%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/graph.c.o\x1b[0m\n'}
+[3.256237] (gtsam) StdoutLine: {'line': b'[  5%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/fs.c.o\x1b[0m\n'}
+[3.261841] (gtsam) StdoutLine: {'line': b'[  5%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/itemsets.c.o\x1b[0m\n'}
+[3.262137] (gtsam) StdoutLine: {'line': b'[  5%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/io.c.o\x1b[0m\n'}
+[3.301014] (gtsam) StdoutLine: {'line': b'[  5%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/mcore.c.o\x1b[0m\n'}
+[3.310966] (-) TimerEvent: {}
+[3.350751] (gtsam) StdoutLine: {'line': b'[  5%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/memory.c.o\x1b[0m\n'}
+[3.358898] (gtsam) StdoutLine: {'line': b'[  5%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/omp.c.o\x1b[0m\n'}
+[3.380884] (gtsam) StdoutLine: {'line': b'[  5%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/pdb.c.o\x1b[0m\n'}
+[3.384090] (gtsam) StdoutLine: {'line': b'[  5%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/random.c.o\x1b[0m\n'}
+[3.385449] (gtsam) StdoutLine: {'line': b'[  8%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/pqueue.c.o\x1b[0m\n'}
+[3.398276] (gtsam) StdoutLine: {'line': b'[  8%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/rw.c.o\x1b[0m\n'}
+[3.403305] (gtsam) StdoutLine: {'line': b'[  8%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/seq.c.o\x1b[0m\n'}
+[3.411085] (-) TimerEvent: {}
+[3.418299] (gtsam) StdoutLine: {'line': b'[  8%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/sort.c.o\x1b[0m\n'}
+[3.438985] (gtsam) StdoutLine: {'line': b'[  8%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/string.c.o\x1b[0m\n'}
+[3.444373] (gtsam) StdoutLine: {'line': b'[  8%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/timers.c.o\x1b[0m\n'}
+[3.452460] (gtsam) StdoutLine: {'line': b'[  8%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/tokenizer.c.o\x1b[0m\n'}
+[3.511204] (-) TimerEvent: {}
+[3.519345] (gtsam) StdoutLine: {'line': b'[  8%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/auxapi.c.o\x1b[0m\n'}
+[3.519579] (gtsam) StdoutLine: {'line': b'[  8%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/__/GKlib/util.c.o\x1b[0m\n'}
+[3.530547] (gtsam) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/balance.c.o\x1b[0m\n'}
+[3.566599] (gtsam) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/bucketsort.c.o\x1b[0m\n'}
+[3.574374] (gtsam) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/coarsen.c.o\x1b[0m\n'}
+[3.574615] (gtsam) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/checkgraph.c.o\x1b[0m\n'}
+[3.582782] (gtsam) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/contig.c.o\x1b[0m\n'}
+[3.583041] (gtsam) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/compress.c.o\x1b[0m\n'}
+[3.609405] (gtsam) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/debug.c.o\x1b[0m\n'}
+[3.611348] (-) TimerEvent: {}
+[3.615370] (gtsam) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/fm.c.o\x1b[0m\n'}
+[3.631045] (gtsam) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/fortran.c.o\x1b[0m\n'}
+[3.693810] (gtsam) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/frename.c.o\x1b[0m\n'}
+[3.711486] (-) TimerEvent: {}
+[3.749376] (gtsam) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/gklib.c.o\x1b[0m\n'}
+[3.780677] (gtsam) StdoutLine: {'line': b'[ 13%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/graph.c.o\x1b[0m\n'}
+[3.795556] (gtsam) StdoutLine: {'line': b'[ 13%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/initpart.c.o\x1b[0m\n'}
+[3.809169] (gtsam) StdoutLine: {'line': b'[ 13%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/kmetis.c.o\x1b[0m\n'}
+[3.809507] (gtsam) StdoutLine: {'line': b'[ 13%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/kwayrefine.c.o\x1b[0m\n'}
+[3.811602] (-) TimerEvent: {}
+[3.818461] (gtsam) StdoutLine: {'line': b'[ 13%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/kwayfm.c.o\x1b[0m\n'}
+[3.837259] (gtsam) StdoutLine: {'line': b'[ 13%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/mcutil.c.o\x1b[0m\n'}
+[3.875336] (gtsam) StdoutLine: {'line': b'[ 13%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/mesh.c.o\x1b[0m\n'}
+[3.911724] (-) TimerEvent: {}
+[3.912286] (gtsam) StdoutLine: {'line': b'[ 13%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/meshpart.c.o\x1b[0m\n'}
+[3.952013] (gtsam) StdoutLine: {'line': b'[ 13%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/minconn.c.o\x1b[0m\n'}
+[3.962836] (gtsam) StdoutLine: {'line': b'[ 13%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/mincover.c.o\x1b[0m\n'}
+[3.963968] (gtsam) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/mmd.c.o\x1b[0m\n'}
+[3.971854] (gtsam) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/ometis.c.o\x1b[0m\n'}
+[3.978415] (gtsam) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/options.c.o\x1b[0m\n'}
+[4.011859] (-) TimerEvent: {}
+[4.044976] (gtsam) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/parmetis.c.o\x1b[0m\n'}
+[4.063349] (gtsam) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/pmetis.c.o\x1b[0m\n'}
+[4.075620] (gtsam) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/refine.c.o\x1b[0m\n'}
+[4.096352] (gtsam) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/separator.c.o\x1b[0m\n'}
+[4.096654] (gtsam) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/sfm.c.o\x1b[0m\n'}
+[4.098236] (gtsam) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/srefine.c.o\x1b[0m\n'}
+[4.111995] (-) TimerEvent: {}
+[4.142382] (gtsam) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/stat.c.o\x1b[0m\n'}
+[4.199601] (gtsam) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/timing.c.o\x1b[0m\n'}
+[4.202913] (gtsam) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/util.c.o\x1b[0m\n'}
+[4.212116] (-) TimerEvent: {}
+[4.217133] (gtsam) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding C object gtsam/3rdparty/metis/libmetis/CMakeFiles/metis-gtsam.dir/wspace.c.o\x1b[0m\n'}
+[4.312299] (-) TimerEvent: {}
+[4.412684] (-) TimerEvent: {}
+[4.513266] (-) TimerEvent: {}
+[4.613626] (-) TimerEvent: {}
+[4.711770] (gtsam) StdoutLine: {'line': b'[ 18%] \x1b[32m\x1b[1mLinking C shared library libmetis-gtsam.so\x1b[0m\n'}
+[4.713726] (-) TimerEvent: {}
+[4.773115] (gtsam) StdoutLine: {'line': b'[ 18%] Built target metis-gtsam\n'}
+[4.800475] (gtsam) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding C object gtsam/CMakeFiles/gtsam.dir/3rdparty/SuiteSparse_config/SuiteSparse_config.c.o\x1b[0m\n'}
+[4.802225] (gtsam) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding C object gtsam/CMakeFiles/gtsam.dir/3rdparty/CCOLAMD/Source/ccolamd.c.o\x1b[0m\n'}
+[4.802616] (gtsam) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding CXX object gtsam/CMakeFiles/gtsam.dir/base/debug.cpp.o\x1b[0m\n'}
+[4.802737] (gtsam) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding CXX object gtsam/CMakeFiles/gtsam.dir/base/Matrix.cpp.o\x1b[0m\n'}
+[4.802832] (gtsam) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding CXX object gtsam/CMakeFiles/gtsam.dir/base/cholesky.cpp.o\x1b[0m\n'}
+[4.803076] (gtsam) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding CXX object gtsam/CMakeFiles/gtsam.dir/base/DSFVector.cpp.o\x1b[0m\n'}
+[4.803132] (gtsam) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object gtsam/CMakeFiles/gtsam.dir/base/timing.cpp.o\x1b[0m\n'}
+[4.803181] (gtsam) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object gtsam/CMakeFiles/gtsam.dir/basis/Chebyshev.cpp.o\x1b[0m\n'}
+[4.803268] (gtsam) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object gtsam/CMakeFiles/gtsam.dir/base/VerticalBlockMatrix.cpp.o\x1b[0m\n'}
+[4.804042] (gtsam) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object gtsam/CMakeFiles/gtsam.dir/base/Vector.cpp.o\x1b[0m\n'}
+[4.804264] (gtsam) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object gtsam/CMakeFiles/gtsam.dir/base/SymmetricBlockMatrix.cpp.o\x1b[0m\n'}
+[4.804380] (gtsam) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object gtsam/CMakeFiles/gtsam.dir/basis/Chebyshev2.cpp.o\x1b[0m\n'}
+[4.804474] (gtsam) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object gtsam/CMakeFiles/gtsam.dir/base/types.cpp.o\x1b[0m\n'}
+[4.804683] (gtsam) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object gtsam/CMakeFiles/gtsam.dir/base/utilities.cpp.o\x1b[0m\n'}
+[4.812069] (gtsam) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object gtsam/CMakeFiles/gtsam.dir/geometry/Cal3.cpp.o\x1b[0m\n'}
+[4.816284] (-) TimerEvent: {}
+[4.823353] (gtsam) StdoutLine: {'line': b'[ 21%] \x1b[32m\x1b[1mLinking CXX static library libCppUnitLite.a\x1b[0m\n'}
+[4.886514] (gtsam) StdoutLine: {'line': b'[ 21%] Built target CppUnitLite\n'}
+[4.910332] (gtsam) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object gtsam/CMakeFiles/gtsam.dir/geometry/Cal3Bundler.cpp.o\x1b[0m\n'}
+[4.916463] (gtsam) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object gtsam/CMakeFiles/gtsam.dir/geometry/Cal3DS2.cpp.o\x1b[0m\n'}
+[4.916758] (-) TimerEvent: {}
+[5.017045] (-) TimerEvent: {}
+[5.117483] (-) TimerEvent: {}
+[5.217875] (-) TimerEvent: {}
+[5.295138] (gtsam) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object gtsam/CMakeFiles/gtsam.dir/geometry/Cal3DS2_Base.cpp.o\x1b[0m\n'}
+[5.318048] (-) TimerEvent: {}
+[5.418426] (-) TimerEvent: {}
+[5.518873] (-) TimerEvent: {}
+[5.619247] (-) TimerEvent: {}
+[5.722416] (-) TimerEvent: {}
+[5.724147] (gtsam) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object gtsam/CMakeFiles/gtsam.dir/geometry/Cal3Fisheye.cpp.o\x1b[0m\n'}
+[5.822555] (-) TimerEvent: {}
+[5.922984] (-) TimerEvent: {}
+[6.023413] (-) TimerEvent: {}
+[6.123773] (-) TimerEvent: {}
+[6.226264] (-) TimerEvent: {}
+[6.329285] (-) TimerEvent: {}
+[6.429698] (-) TimerEvent: {}
+[6.530126] (-) TimerEvent: {}
+[6.630555] (-) TimerEvent: {}
+[6.730994] (-) TimerEvent: {}
+[6.831473] (-) TimerEvent: {}
+[6.931872] (-) TimerEvent: {}
+[7.032345] (-) TimerEvent: {}
+[7.132748] (-) TimerEvent: {}
+[7.233177] (-) TimerEvent: {}
+[7.336511] (-) TimerEvent: {}
+[7.436283] (gtsam) StderrLine: {'line': b'gmake[2]: *** [gtsam/CMakeFiles/gtsam.dir/build.make:146: gtsam/CMakeFiles/gtsam.dir/base/Vector.cpp.o] Interrupt\n'}
+[7.436456] (gtsam) StderrLine: {'line': b'gmake[2]: *** [gtsam/CMakeFiles/gtsam.dir/build.make:104: gtsam/CMakeFiles/gtsam.dir/base/DSFVector.cpp.o] Interrupt\n'}
+[7.436506] (-) TimerEvent: {}
+[7.436602] (gtsam) StderrLine: {'line': b'gmake[2]: *** [gtsam/CMakeFiles/gtsam.dir/build.make:258: gtsam/CMakeFiles/gtsam.dir/basis/Chebyshev2.cpp.o] Interrupt\n'}
+[7.436658] (gtsam) StderrLine: {'line': b'gmake[2]: *** [gtsam/CMakeFiles/gtsam.dir/build.make:286: gtsam/CMakeFiles/gtsam.dir/geometry/Cal3Bundler.cpp.o] Interrupt\n'}
+[7.436701] (gtsam) StderrLine: {'line': b'gmake[2]: *** [gtsam/CMakeFiles/gtsam.dir/build.make:300: gtsam/CMakeFiles/gtsam.dir/geometry/Cal3DS2.cpp.o] Interrupt\n'}
+[7.436743] (gtsam) StderrLine: {'line': b'gmake[2]: *** [gtsam/CMakeFiles/gtsam.dir/build.make:314: gtsam/CMakeFiles/gtsam.dir/geometry/Cal3DS2_Base.cpp.o] Interrupt\n'}
+[7.436784] (gtsam) StderrLine: {'line': b'gmake[2]: *** [gtsam/CMakeFiles/gtsam.dir/build.make:188: gtsam/CMakeFiles/gtsam.dir/base/debug.cpp.o] Interrupt\n'}
+[7.436824] (gtsam) StderrLine: {'line': b'gmake[2]: *** [gtsam/CMakeFiles/gtsam.dir/build.make:272: gtsam/CMakeFiles/gtsam.dir/geometry/Cal3.cpp.o] Interrupt\n'}
+[7.436863] (gtsam) StderrLine: {'line': b'gmake[2]: *** [gtsam/CMakeFiles/gtsam.dir/build.make:160: gtsam/CMakeFiles/gtsam.dir/base/VerticalBlockMatrix.cpp.o] Interrupt\n'}
+[7.436908] (gtsam) StderrLine: {'line': b'gmake[2]: *** [gtsam/CMakeFiles/gtsam.dir/build.make:328: gtsam/CMakeFiles/gtsam.dir/geometry/Cal3Fisheye.cpp.o] Interrupt\n'}
+[7.436947] (gtsam) StderrLine: {'line': b'gmake[2]: *** [gtsam/CMakeFiles/gtsam.dir/build.make:202: gtsam/CMakeFiles/gtsam.dir/base/timing.cpp.o] Interrupt\n'}
+[7.436986] (gtsam) StderrLine: {'line': b'gmake[2]: *** [gtsam/CMakeFiles/gtsam.dir/build.make:216: gtsam/CMakeFiles/gtsam.dir/base/types.cpp.o] Interrupt\n'}
+[7.437848] (gtsam) StderrLine: {'line': b'gmake[2]: *** [gtsam/CMakeFiles/gtsam.dir/build.make:118: gtsam/CMakeFiles/gtsam.dir/base/Matrix.cpp.o] Interrupt\n'}
+[7.437960] (gtsam) StderrLine: {'line': b'gmake[2]: *** [gtsam/CMakeFiles/gtsam.dir/build.make:132: gtsam/CMakeFiles/gtsam.dir/base/SymmetricBlockMatrix.cpp.o] Interrupt\n'}
+[7.439980] (gtsam) StderrLine: {'line': b'gmake[2]: *** [gtsam/CMakeFiles/gtsam.dir/build.make:244: gtsam/CMakeFiles/gtsam.dir/basis/Chebyshev.cpp.o] Interrupt\n'}
+[7.445595] (gtsam) StderrLine: {'line': b'gmake[2]: *** [gtsam/CMakeFiles/gtsam.dir/build.make:174: gtsam/CMakeFiles/gtsam.dir/base/cholesky.cpp.o] Interrupt\n'}
+[7.445720] (gtsam) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:3335: gtsam/CMakeFiles/gtsam.dir/all] Interrupt\n'}
+[7.446131] (gtsam) StderrLine: {'line': b'gmake: *** [Makefile:166: all] Interrupt\n'}
+[7.471724] (gtsam) CommandEnded: {'returncode': -2}
+[7.483120] (gtsam) JobEnded: {'identifier': 'gtsam', 'rc': 'SIGINT'}
+[7.493655] (-) EventReactorShutdown: {}

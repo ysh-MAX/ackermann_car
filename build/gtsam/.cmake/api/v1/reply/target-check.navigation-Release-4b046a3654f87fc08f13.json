@@ -1,0 +1,279 @@
+{
+	"backtrace" : 3,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_custom_target",
+			"gtsamAddTestsGlob_impl",
+			"gtsamAddTestsGlob",
+			"add_dependencies"
+		],
+		"files" : 
+		[
+			"cmake/GtsamTesting.cmake",
+			"gtsam/navigation/tests/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 1
+			},
+			{
+				"command" : 2,
+				"file" : 1,
+				"line" : 27,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 30,
+				"parent" : 1
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 129,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			}
+		]
+	},
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 4,
+			"id" : "testAHRSFactor::@66805563981a72eac28c"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "testAttitudeFactor::@66805563981a72eac28c"
+		},
+		{
+			"backtrace" : 6,
+			"id" : "testBarometricFactor::@66805563981a72eac28c"
+		},
+		{
+			"backtrace" : 7,
+			"id" : "testCombinedImuFactor::@66805563981a72eac28c"
+		},
+		{
+			"backtrace" : 8,
+			"id" : "testConstantVelocityFactor::@66805563981a72eac28c"
+		},
+		{
+			"backtrace" : 9,
+			"id" : "testGPSFactor::@66805563981a72eac28c"
+		},
+		{
+			"backtrace" : 10,
+			"id" : "testGeographicLib::@66805563981a72eac28c"
+		},
+		{
+			"backtrace" : 11,
+			"id" : "testImuBias::@66805563981a72eac28c"
+		},
+		{
+			"backtrace" : 12,
+			"id" : "testImuFactor::@66805563981a72eac28c"
+		},
+		{
+			"backtrace" : 13,
+			"id" : "testMagFactor::@66805563981a72eac28c"
+		},
+		{
+			"backtrace" : 14,
+			"id" : "testMagPoseFactor::@66805563981a72eac28c"
+		},
+		{
+			"backtrace" : 15,
+			"id" : "testManifoldPreintegration::@66805563981a72eac28c"
+		},
+		{
+			"backtrace" : 16,
+			"id" : "testNavExpressions::@66805563981a72eac28c"
+		},
+		{
+			"backtrace" : 17,
+			"id" : "testNavState::@66805563981a72eac28c"
+		},
+		{
+			"backtrace" : 18,
+			"id" : "testPoseVelocityBias::@66805563981a72eac28c"
+		},
+		{
+			"backtrace" : 19,
+			"id" : "testScenario::@66805563981a72eac28c"
+		},
+		{
+			"backtrace" : 20,
+			"id" : "testScenarioRunner::@66805563981a72eac28c"
+		},
+		{
+			"backtrace" : 21,
+			"id" : "testSerializationNavigation::@66805563981a72eac28c"
+		},
+		{
+			"backtrace" : 22,
+			"id" : "testTangentPreintegration::@66805563981a72eac28c"
+		}
+	],
+	"folder" : 
+	{
+		"name" : "Unit tests"
+	},
+	"id" : "check.navigation::@66805563981a72eac28c",
+	"name" : "check.navigation",
+	"paths" : 
+	{
+		"build" : "gtsam/navigation/tests",
+		"source" : "gtsam/navigation/tests"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "",
+			"sourceIndexes" : 
+			[
+				0
+			]
+		},
+		{
+			"name" : "CMake Rules",
+			"sourceIndexes" : 
+			[
+				1
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 3,
+			"isGenerated" : true,
+			"path" : "/home/yu/Desktop/workspace/ackerman_ws/build/gtsam/gtsam/navigation/tests/CMakeFiles/check.navigation",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "/home/yu/Desktop/workspace/ackerman_ws/build/gtsam/gtsam/navigation/tests/CMakeFiles/check.navigation.rule",
+			"sourceGroupIndex" : 1
+		}
+	],
+	"type" : "UTILITY"
+}

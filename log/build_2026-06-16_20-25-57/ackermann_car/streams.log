@@ -1,0 +1,27 @@
+[0.553s] Invoking command in '/home/yu/Desktop/workspace/ackerman_ws/src/ackermann_car': PYTHONPATH=/home/yu/Desktop/workspace/ackerman_ws/build/ackermann_car/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/yu/Desktop/workspace/ackerman_ws/install/ackermann_car/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ackermann_car build --build-base /home/yu/Desktop/workspace/ackerman_ws/build/ackermann_car/build install --record /home/yu/Desktop/workspace/ackerman_ws/build/ackermann_car/install.log --single-version-externally-managed install_data
+[0.725s] running egg_info
+[0.725s] writing ../../build/ackermann_car/ackermann_car.egg-info/PKG-INFO
+[0.725s] writing dependency_links to ../../build/ackermann_car/ackermann_car.egg-info/dependency_links.txt
+[0.725s] writing entry points to ../../build/ackermann_car/ackermann_car.egg-info/entry_points.txt
+[0.725s] writing requirements to ../../build/ackermann_car/ackermann_car.egg-info/requires.txt
+[0.725s] writing top-level names to ../../build/ackermann_car/ackermann_car.egg-info/top_level.txt
+[0.727s] reading manifest file '../../build/ackermann_car/ackermann_car.egg-info/SOURCES.txt'
+[0.727s] writing manifest file '../../build/ackermann_car/ackermann_car.egg-info/SOURCES.txt'
+[0.727s] running build
+[0.727s] running build_py
+[0.728s] running install
+[0.728s] running install_lib
+[0.729s] running install_data
+[0.729s] copying config/nav2_params.txt -> /home/yu/Desktop/workspace/ackerman_ws/install/ackermann_car/share/ackermann_car/config
+[0.730s] running install_egg_info
+[0.731s] removing '/home/yu/Desktop/workspace/ackerman_ws/install/ackermann_car/lib/python3.10/site-packages/ackermann_car-0.0.0-py3.10.egg-info' (and everything under it)
+[0.731s] Copying ../../build/ackermann_car/ackermann_car.egg-info to /home/yu/Desktop/workspace/ackerman_ws/install/ackermann_car/lib/python3.10/site-packages/ackermann_car-0.0.0-py3.10.egg-info
+[0.732s] running install_scripts
+[0.747s] Installing ackermann_controller script to /home/yu/Desktop/workspace/ackerman_ws/install/ackermann_car/lib/ackermann_car
+[0.747s] Installing map_saver script to /home/yu/Desktop/workspace/ackerman_ws/install/ackermann_car/lib/ackermann_car
+[0.747s] Installing nav2_ackermann_bridge script to /home/yu/Desktop/workspace/ackerman_ws/install/ackermann_car/lib/ackermann_car
+[0.748s] Installing nav_goal_sender script to /home/yu/Desktop/workspace/ackerman_ws/install/ackermann_car/lib/ackermann_car
+[0.748s] Installing odom_publisher script to /home/yu/Desktop/workspace/ackerman_ws/install/ackermann_car/lib/ackermann_car
+[0.748s] Installing twist_to_ackermann script to /home/yu/Desktop/workspace/ackerman_ws/install/ackermann_car/lib/ackermann_car
+[0.748s] writing list of installed files to '/home/yu/Desktop/workspace/ackerman_ws/build/ackermann_car/install.log'
+[0.763s] Invoked command in '/home/yu/Desktop/workspace/ackerman_ws/src/ackermann_car' returned '0': PYTHONPATH=/home/yu/Desktop/workspace/ackerman_ws/build/ackermann_car/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/yu/Desktop/workspace/ackerman_ws/install/ackermann_car/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ackermann_car build --build-base /home/yu/Desktop/workspace/ackerman_ws/build/ackermann_car/build install --record /home/yu/Desktop/workspace/ackerman_ws/build/ackermann_car/install.log --single-version-externally-managed install_data

@@ -1,0 +1,58 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"install"
+		],
+		"files" : 
+		[
+			"gtsam/hybrid/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 5,
+				"parent" : 0
+			}
+		]
+	},
+	"installers" : 
+	[
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"destination" : "include/gtsam/hybrid",
+			"paths" : 
+			[
+				"gtsam/hybrid/GaussianMixture.h",
+				"gtsam/hybrid/GaussianMixtureFactor.h",
+				"gtsam/hybrid/HybridBayesNet.h",
+				"gtsam/hybrid/HybridBayesTree.h",
+				"gtsam/hybrid/HybridConditional.h",
+				"gtsam/hybrid/HybridEliminationTree.h",
+				"gtsam/hybrid/HybridFactor.h",
+				"gtsam/hybrid/HybridFactorGraph.h",
+				"gtsam/hybrid/HybridGaussianFactorGraph.h",
+				"gtsam/hybrid/HybridGaussianISAM.h",
+				"gtsam/hybrid/HybridJunctionTree.h",
+				"gtsam/hybrid/HybridNonlinearFactorGraph.h",
+				"gtsam/hybrid/HybridNonlinearISAM.h",
+				"gtsam/hybrid/HybridSmoother.h",
+				"gtsam/hybrid/HybridValues.h",
+				"gtsam/hybrid/MixtureFactor.h"
+			],
+			"type" : "file"
+		}
+	],
+	"paths" : 
+	{
+		"build" : "gtsam/hybrid",
+		"source" : "gtsam/hybrid"
+	}
+}

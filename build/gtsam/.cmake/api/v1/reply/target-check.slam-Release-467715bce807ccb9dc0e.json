@@ -1,0 +1,379 @@
+{
+	"backtrace" : 3,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_custom_target",
+			"gtsamAddTestsGlob_impl",
+			"gtsamAddTestsGlob",
+			"add_dependencies"
+		],
+		"files" : 
+		[
+			"cmake/GtsamTesting.cmake",
+			"gtsam/slam/tests/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 1
+			},
+			{
+				"command" : 2,
+				"file" : 1,
+				"line" : 1,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 30,
+				"parent" : 1
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 129,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			}
+		]
+	},
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 4,
+			"id" : "testAntiFactor::@c8c6072ddbe61da16c3b"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "testBetweenFactor::@c8c6072ddbe61da16c3b"
+		},
+		{
+			"backtrace" : 6,
+			"id" : "testDataset::@c8c6072ddbe61da16c3b"
+		},
+		{
+			"backtrace" : 7,
+			"id" : "testEssentialMatrixConstraint::@c8c6072ddbe61da16c3b"
+		},
+		{
+			"backtrace" : 8,
+			"id" : "testEssentialMatrixFactor::@c8c6072ddbe61da16c3b"
+		},
+		{
+			"backtrace" : 9,
+			"id" : "testFrobeniusFactor::@c8c6072ddbe61da16c3b"
+		},
+		{
+			"backtrace" : 10,
+			"id" : "testGeneralSFMFactor::@c8c6072ddbe61da16c3b"
+		},
+		{
+			"backtrace" : 11,
+			"id" : "testGeneralSFMFactor_Cal3Bundler::@c8c6072ddbe61da16c3b"
+		},
+		{
+			"backtrace" : 12,
+			"id" : "testInitializePose::@c8c6072ddbe61da16c3b"
+		},
+		{
+			"backtrace" : 13,
+			"id" : "testInitializePose3::@c8c6072ddbe61da16c3b"
+		},
+		{
+			"backtrace" : 14,
+			"id" : "testKarcherMeanFactor::@c8c6072ddbe61da16c3b"
+		},
+		{
+			"backtrace" : 15,
+			"id" : "testLago::@c8c6072ddbe61da16c3b"
+		},
+		{
+			"backtrace" : 16,
+			"id" : "testOrientedPlane3Factor::@c8c6072ddbe61da16c3b"
+		},
+		{
+			"backtrace" : 17,
+			"id" : "testPoseRotationPrior::@c8c6072ddbe61da16c3b"
+		},
+		{
+			"backtrace" : 18,
+			"id" : "testPoseTranslationPrior::@c8c6072ddbe61da16c3b"
+		},
+		{
+			"backtrace" : 19,
+			"id" : "testPriorFactor::@c8c6072ddbe61da16c3b"
+		},
+		{
+			"backtrace" : 20,
+			"id" : "testProjectionFactor::@c8c6072ddbe61da16c3b"
+		},
+		{
+			"backtrace" : 21,
+			"id" : "testReferenceFrameFactor::@c8c6072ddbe61da16c3b"
+		},
+		{
+			"backtrace" : 22,
+			"id" : "testRegularImplicitSchurFactor::@c8c6072ddbe61da16c3b"
+		},
+		{
+			"backtrace" : 23,
+			"id" : "testRotateFactor::@c8c6072ddbe61da16c3b"
+		},
+		{
+			"backtrace" : 24,
+			"id" : "testSerializationDataset::@c8c6072ddbe61da16c3b"
+		},
+		{
+			"backtrace" : 25,
+			"id" : "testSerializationInSlam::@c8c6072ddbe61da16c3b"
+		},
+		{
+			"backtrace" : 26,
+			"id" : "testSlamExpressions::@c8c6072ddbe61da16c3b"
+		},
+		{
+			"backtrace" : 27,
+			"id" : "testSmartFactorBase::@c8c6072ddbe61da16c3b"
+		},
+		{
+			"backtrace" : 28,
+			"id" : "testSmartProjectionFactor::@c8c6072ddbe61da16c3b"
+		},
+		{
+			"backtrace" : 29,
+			"id" : "testSmartProjectionPoseFactor::@c8c6072ddbe61da16c3b"
+		},
+		{
+			"backtrace" : 30,
+			"id" : "testSmartProjectionRigFactor::@c8c6072ddbe61da16c3b"
+		},
+		{
+			"backtrace" : 31,
+			"id" : "testStereoFactor::@c8c6072ddbe61da16c3b"
+		},
+		{
+			"backtrace" : 32,
+			"id" : "testTriangulationFactor::@c8c6072ddbe61da16c3b"
+		}
+	],
+	"folder" : 
+	{
+		"name" : "Unit tests"
+	},
+	"id" : "check.slam::@c8c6072ddbe61da16c3b",
+	"name" : "check.slam",
+	"paths" : 
+	{
+		"build" : "gtsam/slam/tests",
+		"source" : "gtsam/slam/tests"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "",
+			"sourceIndexes" : 
+			[
+				0
+			]
+		},
+		{
+			"name" : "CMake Rules",
+			"sourceIndexes" : 
+			[
+				1
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 3,
+			"isGenerated" : true,
+			"path" : "/home/yu/Desktop/workspace/ackerman_ws/build/gtsam/gtsam/slam/tests/CMakeFiles/check.slam",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "/home/yu/Desktop/workspace/ackerman_ws/build/gtsam/gtsam/slam/tests/CMakeFiles/check.slam.rule",
+			"sourceGroupIndex" : 1
+		}
+	],
+	"type" : "UTILITY"
+}

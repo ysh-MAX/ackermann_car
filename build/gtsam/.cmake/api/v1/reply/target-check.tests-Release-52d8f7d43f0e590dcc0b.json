@@ -1,0 +1,439 @@
+{
+	"backtrace" : 3,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_custom_target",
+			"gtsamAddTestsGlob_impl",
+			"gtsamAddTestsGlob",
+			"add_dependencies"
+		],
+		"files" : 
+		[
+			"cmake/GtsamTesting.cmake",
+			"tests/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 1
+			},
+			{
+				"command" : 2,
+				"file" : 1,
+				"line" : 11,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 30,
+				"parent" : 1
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 129,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 177,
+				"parent" : 2
+			}
+		]
+	},
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 4,
+			"id" : "testBoundingConstraint::@a44f0ac069e85531cdee"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "testDoglegOptimizer::@a44f0ac069e85531cdee"
+		},
+		{
+			"backtrace" : 6,
+			"id" : "testExpressionFactor::@a44f0ac069e85531cdee"
+		},
+		{
+			"backtrace" : 7,
+			"id" : "testExtendedKalmanFilter::@a44f0ac069e85531cdee"
+		},
+		{
+			"backtrace" : 8,
+			"id" : "testGaussianBayesTreeB::@a44f0ac069e85531cdee"
+		},
+		{
+			"backtrace" : 9,
+			"id" : "testGaussianFactorGraphB::@a44f0ac069e85531cdee"
+		},
+		{
+			"backtrace" : 10,
+			"id" : "testGaussianISAM::@a44f0ac069e85531cdee"
+		},
+		{
+			"backtrace" : 11,
+			"id" : "testGaussianISAM2::@a44f0ac069e85531cdee"
+		},
+		{
+			"backtrace" : 12,
+			"id" : "testGaussianJunctionTreeB::@a44f0ac069e85531cdee"
+		},
+		{
+			"backtrace" : 13,
+			"id" : "testGeneralSFMFactorB::@a44f0ac069e85531cdee"
+		},
+		{
+			"backtrace" : 14,
+			"id" : "testGncOptimizer::@a44f0ac069e85531cdee"
+		},
+		{
+			"backtrace" : 15,
+			"id" : "testGradientDescentOptimizer::@a44f0ac069e85531cdee"
+		},
+		{
+			"backtrace" : 16,
+			"id" : "testGraph::@a44f0ac069e85531cdee"
+		},
+		{
+			"backtrace" : 17,
+			"id" : "testImuPreintegration::@a44f0ac069e85531cdee"
+		},
+		{
+			"backtrace" : 18,
+			"id" : "testIterative::@a44f0ac069e85531cdee"
+		},
+		{
+			"backtrace" : 19,
+			"id" : "testLie::@a44f0ac069e85531cdee"
+		},
+		{
+			"backtrace" : 20,
+			"id" : "testManifold::@a44f0ac069e85531cdee"
+		},
+		{
+			"backtrace" : 21,
+			"id" : "testMarginals::@a44f0ac069e85531cdee"
+		},
+		{
+			"backtrace" : 22,
+			"id" : "testNonlinearEquality::@a44f0ac069e85531cdee"
+		},
+		{
+			"backtrace" : 23,
+			"id" : "testNonlinearFactor::@a44f0ac069e85531cdee"
+		},
+		{
+			"backtrace" : 24,
+			"id" : "testNonlinearFactorGraph::@a44f0ac069e85531cdee"
+		},
+		{
+			"backtrace" : 25,
+			"id" : "testNonlinearISAM::@a44f0ac069e85531cdee"
+		},
+		{
+			"backtrace" : 26,
+			"id" : "testNonlinearOptimizer::@a44f0ac069e85531cdee"
+		},
+		{
+			"backtrace" : 27,
+			"id" : "testPCGSolver::@a44f0ac069e85531cdee"
+		},
+		{
+			"backtrace" : 28,
+			"id" : "testPreconditioner::@a44f0ac069e85531cdee"
+		},
+		{
+			"backtrace" : 29,
+			"id" : "testRobust::@a44f0ac069e85531cdee"
+		},
+		{
+			"backtrace" : 30,
+			"id" : "testRot3Optimization::@a44f0ac069e85531cdee"
+		},
+		{
+			"backtrace" : 31,
+			"id" : "testSerializationSlam::@a44f0ac069e85531cdee"
+		},
+		{
+			"backtrace" : 32,
+			"id" : "testSimulated2D::@a44f0ac069e85531cdee"
+		},
+		{
+			"backtrace" : 33,
+			"id" : "testSimulated2DOriented::@a44f0ac069e85531cdee"
+		},
+		{
+			"backtrace" : 34,
+			"id" : "testSimulated3D::@a44f0ac069e85531cdee"
+		},
+		{
+			"backtrace" : 35,
+			"id" : "testSubgraphPreconditioner::@a44f0ac069e85531cdee"
+		},
+		{
+			"backtrace" : 36,
+			"id" : "testSubgraphSolver::@a44f0ac069e85531cdee"
+		},
+		{
+			"backtrace" : 37,
+			"id" : "testTranslationRecovery::@a44f0ac069e85531cdee"
+		},
+		{
+			"backtrace" : 38,
+			"id" : "testVisualISAM2::@a44f0ac069e85531cdee"
+		}
+	],
+	"folder" : 
+	{
+		"name" : "Unit tests"
+	},
+	"id" : "check.tests::@a44f0ac069e85531cdee",
+	"name" : "check.tests",
+	"paths" : 
+	{
+		"build" : "tests",
+		"source" : "tests"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "",
+			"sourceIndexes" : 
+			[
+				0
+			]
+		},
+		{
+			"name" : "CMake Rules",
+			"sourceIndexes" : 
+			[
+				1
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 3,
+			"isGenerated" : true,
+			"path" : "/home/yu/Desktop/workspace/ackerman_ws/build/gtsam/tests/CMakeFiles/check.tests",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "/home/yu/Desktop/workspace/ackerman_ws/build/gtsam/tests/CMakeFiles/check.tests.rule",
+			"sourceGroupIndex" : 1
+		}
+	],
+	"type" : "UTILITY"
+}

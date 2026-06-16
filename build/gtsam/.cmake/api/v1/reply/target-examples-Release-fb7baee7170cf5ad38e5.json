@@ -1,0 +1,741 @@
+{
+	"backtrace" : 3,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_custom_target",
+			"include",
+			"add_dependencies",
+			"gtsamAddExesGlob_impl",
+			"gtsamAddExamplesGlob"
+		],
+		"files" : 
+		[
+			"cmake/GtsamTesting.cmake",
+			"CMakeLists.txt",
+			"examples/CMakeLists.txt",
+			"gtsam_unstable/discrete/examples/CMakeLists.txt",
+			"gtsam_unstable/examples/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 43,
+				"parent" : 0
+			},
+			{
+				"file" : 0,
+				"parent" : 1
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 117,
+				"parent" : 2
+			},
+			{
+				"file" : 2
+			},
+			{
+				"command" : 4,
+				"file" : 2,
+				"line" : 5,
+				"parent" : 4
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 55,
+				"parent" : 5
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 6
+			},
+			{
+				"file" : 3
+			},
+			{
+				"command" : 4,
+				"file" : 3,
+				"line" : 5,
+				"parent" : 58
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 55,
+				"parent" : 59
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 60
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 60
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 60
+			},
+			{
+				"file" : 4
+			},
+			{
+				"command" : 4,
+				"file" : 4,
+				"line" : 5,
+				"parent" : 64
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 55,
+				"parent" : 65
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 66
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 66
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 66
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 66
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 66
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 66
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 66
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 66
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 66
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 293,
+				"parent" : 66
+			}
+		]
+	},
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 7,
+			"id" : "CameraResectioning::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 8,
+			"id" : "CombinedImuFactorsExample::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 9,
+			"id" : "CreateSFMExampleData::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 10,
+			"id" : "DiscreteBayesNetExample::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 11,
+			"id" : "DiscreteBayesNet_FG::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 12,
+			"id" : "FisheyeExample::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 13,
+			"id" : "HMMExample::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 14,
+			"id" : "IMUKittiExampleGPS::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 15,
+			"id" : "ISAM2Example_SmartFactor::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 16,
+			"id" : "ImuFactorsExample::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 17,
+			"id" : "ImuFactorsExample2::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 18,
+			"id" : "InverseKinematicsExampleExpressions::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 19,
+			"id" : "LocalizationExample::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 20,
+			"id" : "METISOrderingExample::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 21,
+			"id" : "OdometryExample::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 22,
+			"id" : "PlanarSLAMExample::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 23,
+			"id" : "Pose2SLAMExample::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 24,
+			"id" : "Pose2SLAMExampleExpressions::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 25,
+			"id" : "Pose2SLAMExample_g2o::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 26,
+			"id" : "Pose2SLAMExample_graph::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 27,
+			"id" : "Pose2SLAMExample_graphviz::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 28,
+			"id" : "Pose2SLAMExample_lago::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 29,
+			"id" : "Pose2SLAMStressTest::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 30,
+			"id" : "Pose2SLAMwSPCG::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 31,
+			"id" : "Pose3Localization::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 32,
+			"id" : "Pose3SLAMExampleExpressions_BearingRangeWithTransform::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 33,
+			"id" : "Pose3SLAMExample_changeKeys::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 34,
+			"id" : "Pose3SLAMExample_g2o::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 35,
+			"id" : "Pose3SLAMExample_initializePose3Chordal::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 36,
+			"id" : "Pose3SLAMExample_initializePose3Gradient::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 37,
+			"id" : "RangeISAMExample_plaza2::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 38,
+			"id" : "SFMExample::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 39,
+			"id" : "SFMExampleExpressions::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 40,
+			"id" : "SFMExampleExpressions_bal::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 41,
+			"id" : "SFMExample_SmartFactor::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 42,
+			"id" : "SFMExample_SmartFactorPCG::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 43,
+			"id" : "SFMExample_bal::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 44,
+			"id" : "SFMExample_bal_COLAMD_METIS::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 45,
+			"id" : "SelfCalibrationExample::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 46,
+			"id" : "ShonanAveragingCLI::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 47,
+			"id" : "SimpleRotation::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 48,
+			"id" : "SolverComparer::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 49,
+			"id" : "StereoVOExample::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 50,
+			"id" : "StereoVOExample_large::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 51,
+			"id" : "TimeTBB::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 52,
+			"id" : "TriangulationLOSTExample::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 53,
+			"id" : "UGM_chain::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 54,
+			"id" : "UGM_small::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 55,
+			"id" : "VisualISAM2Example::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 56,
+			"id" : "VisualISAMExample::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 57,
+			"id" : "easyPoint2KalmanFilter::@714eac15f71a94114fdf"
+		},
+		{
+			"backtrace" : 61,
+			"id" : "schedulingExample::@c75ceaa1a88b0d882fcc"
+		},
+		{
+			"backtrace" : 62,
+			"id" : "schedulingQuals12::@c75ceaa1a88b0d882fcc"
+		},
+		{
+			"backtrace" : 63,
+			"id" : "schedulingQuals13::@c75ceaa1a88b0d882fcc"
+		},
+		{
+			"backtrace" : 67,
+			"id" : "ConcurrentCalibration::@2315e8b6133ac24b30b8"
+		},
+		{
+			"backtrace" : 68,
+			"id" : "ConcurrentFilteringAndSmoothingExample::@2315e8b6133ac24b30b8"
+		},
+		{
+			"backtrace" : 69,
+			"id" : "FixedLagSmootherExample::@2315e8b6133ac24b30b8"
+		},
+		{
+			"backtrace" : 70,
+			"id" : "GncPoseAveragingExample::@2315e8b6133ac24b30b8"
+		},
+		{
+			"backtrace" : 71,
+			"id" : "ISAM2_SmartFactorStereo_IMU::@2315e8b6133ac24b30b8"
+		},
+		{
+			"backtrace" : 72,
+			"id" : "SmartProjectionFactorExample::@2315e8b6133ac24b30b8"
+		},
+		{
+			"backtrace" : 73,
+			"id" : "SmartRangeExample_plaza1::@2315e8b6133ac24b30b8"
+		},
+		{
+			"backtrace" : 74,
+			"id" : "SmartRangeExample_plaza2::@2315e8b6133ac24b30b8"
+		},
+		{
+			"backtrace" : 75,
+			"id" : "SmartStereoProjectionFactorExample::@2315e8b6133ac24b30b8"
+		},
+		{
+			"backtrace" : 76,
+			"id" : "TimeOfArrivalExample::@2315e8b6133ac24b30b8"
+		}
+	],
+	"id" : "examples::@6890427a1f51a3e7e1df",
+	"name" : "examples",
+	"paths" : 
+	{
+		"build" : ".",
+		"source" : "."
+	},
+	"sources" : [],
+	"type" : "UTILITY"
+}
